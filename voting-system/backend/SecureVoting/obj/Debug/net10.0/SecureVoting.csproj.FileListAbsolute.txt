@@ -1,0 +1,98 @@
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\bin\Debug\net10.0\appsettings.json
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\bin\Debug\net10.0\SecureVoting.staticwebassets.endpoints.json
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\bin\Debug\net10.0\SecureVoting.exe
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\bin\Debug\net10.0\SecureVoting.deps.json
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\bin\Debug\net10.0\SecureVoting.runtimeconfig.json
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\bin\Debug\net10.0\SecureVoting.dll
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\bin\Debug\net10.0\SecureVoting.pdb
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\bin\Debug\net10.0\BCrypt.Net-Next.dll
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\bin\Debug\net10.0\MySqlConnector.dll
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\bin\Debug\net10.0\Pomelo.EntityFrameworkCore.MySql.dll
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\obj\Debug\net10.0\SecureVoting.csproj.AssemblyReference.cache
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\obj\Debug\net10.0\SecureVoting.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\obj\Debug\net10.0\SecureVoting.AssemblyInfoInputs.cache
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\obj\Debug\net10.0\SecureVoting.AssemblyInfo.cs
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\obj\Debug\net10.0\SecureVoting.csproj.CoreCompileInputs.cache
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\obj\Debug\net10.0\SecureVoting.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\obj\Debug\net10.0\SecureVoting.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\obj\Debug\net10.0\scopedcss\bundle\SecureVoting.styles.css
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\obj\Debug\net10.0\SecureVo.9311708B.Up2Date
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\obj\Debug\net10.0\SecureVoting.dll
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\obj\Debug\net10.0\refint\SecureVoting.dll
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\obj\Debug\net10.0\SecureVoting.pdb
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\obj\Debug\net10.0\SecureVoting.genruntimeconfig.cache
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\obj\Debug\net10.0\ref\SecureVoting.dll
+C:\Users\LATITUDE\Pictures\voting-system\backend\SecureVoting\obj\Debug\net10.0\SecureVoting.sourcelink.json
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\bin\Debug\net10.0\appsettings.json
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\bin\Debug\net10.0\SecureVoting.staticwebassets.endpoints.json
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\bin\Debug\net10.0\SecureVoting.exe
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\bin\Debug\net10.0\SecureVoting.deps.json
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\bin\Debug\net10.0\SecureVoting.runtimeconfig.json
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\bin\Debug\net10.0\SecureVoting.dll
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\bin\Debug\net10.0\SecureVoting.pdb
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\bin\Debug\net10.0\BCrypt.Net-Next.dll
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\bin\Debug\net10.0\MySqlConnector.dll
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\bin\Debug\net10.0\Pomelo.EntityFrameworkCore.MySql.dll
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\obj\Debug\net10.0\SecureVoting.csproj.AssemblyReference.cache
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\obj\Debug\net10.0\SecureVoting.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\obj\Debug\net10.0\SecureVoting.AssemblyInfoInputs.cache
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\obj\Debug\net10.0\SecureVoting.AssemblyInfo.cs
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\obj\Debug\net10.0\SecureVoting.csproj.CoreCompileInputs.cache
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\obj\Debug\net10.0\SecureVoting.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\obj\Debug\net10.0\SecureVoting.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\obj\Debug\net10.0\SecureVoting.sourcelink.json
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\obj\Debug\net10.0\scopedcss\bundle\SecureVoting.styles.css
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\obj\Debug\net10.0\SecureVo.9311708B.Up2Date
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\obj\Debug\net10.0\SecureVoting.dll
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\obj\Debug\net10.0\refint\SecureVoting.dll
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\obj\Debug\net10.0\SecureVoting.pdb
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\obj\Debug\net10.0\SecureVoting.genruntimeconfig.cache
+C:\Users\LATITUDE\Desktop\lab wad\voting-system\backend\SecureVoting\obj\Debug\net10.0\ref\SecureVoting.dll
